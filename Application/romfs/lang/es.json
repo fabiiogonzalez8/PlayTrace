@@ -1,0 +1,366 @@
+{
+    "allActivity": {
+        "sort": {
+            "firstPlayed": "Ordenar por: Jugado por primera vez",
+            "leastLaunched": "Ordenar por: Jugado menos veces",
+            "leastPlaytime": "Ordenar por: Jugado menos tiempo",
+            "mostLaunched": "Ordenar por: Jugado más veces",
+            "mostPlaytime": "Ordenar por: Jugado más tiempo",
+            "name": "Ordenar por: Nombre",
+            "recentlyPlayed": "Ordenar por: Jugado recientemente"
+        },
+        "console": "Consola",
+        "allConsoles": "Todas las consolas"
+    },
+    "common": {
+        "12H": "$[h]$[s]",
+        "activityFor": {
+            "day": "Actividad para el $[d] de $[m]",
+            "dayYear": "Actividad para el $[d] de $[m], $[y]",
+            "month": "Actividad para $[m] $[y]",
+            "year": "Actividad para $[y]"
+        },
+        "AM": "AM",
+        "am": "am",
+        "atmosphere": "Atmosphere",
+        "buttonHint": {
+            "back": "Volver",
+            "date": "Selecciona fecha",
+            "exit": "Salir",
+            "ok": "OK",
+            "sort": "Ordenar",
+            "view": "Cambiar vista",
+            "console": "Consola",
+            "cancel": "Cancelar"
+        },
+        "close": "Cerrar",
+        "dateFormat": "$[d] $[m]",
+        "dateFormatYear": "$[d] $[m], $[y]",
+        "dateSuffix": {
+            "nd": "",
+            "rd": "",
+            "st": "",
+            "th": ""
+        },
+        "datePanel": {
+            "headingDate": "Ver fecha",
+            "headingMonth": "Ver mes",
+            "headingYear": "Ver año",
+            "day": "Día",
+            "month": "Mes",
+            "year": "Año"
+        },
+        "default": "Predeterminado del sistema",
+        "disabled": "Desactivado",
+        "enabled": "Activado",
+        "heading": "Actividad de $[name]",
+        "lastPlayed": {
+            "future": "Jugado en el futuro",
+            "secs": "Jugado hace segundos",
+            "1min": "Jugado hace un minuto",
+            "mins": "Jugado hace $[m] minutos",
+            "1hr": "Jugado hace 1 hora",
+            "hrs": "Jugado hace $[h] horas",
+            "1day": "Jugado hace 1 día",
+            "days": "Jugado hace $[d] días",
+            "date": "Jugado el $[d] de $[m]",
+            "dateYear": "Jugado el $[d] de $[m], $[y]"
+        },
+        "month": {
+            "jan": "Enero",
+            "feb": "Febrero",
+            "mar": "Marzo",
+            "apr": "Abril",
+            "may": "Mayo",
+            "jun": "Junio",
+            "jul": "Julio",
+            "aug": "Agosto",
+            "sep": "Septiembre",
+            "oct": "Octubre",
+            "nov": "Noviembre",
+            "dec": "Diciembre",
+            "short": {
+                "jan": "Ene",
+                "feb": "Feb",
+                "mar": "Mar",
+                "apr": "Abr",
+                "may": "May",
+                "jun": "Jun",
+                "jul": "Jul",
+                "aug": "Ago",
+                "sep": "Sep",
+                "oct": "Oct",
+                "nov": "Nov",
+                "dec": "Dic"
+            }
+        },
+        "off": "Off",
+        "on": "On",
+        "no": "No",
+        "noActivity": "No se registró actividad de juego durante este período de tiempo.",
+        "playtimeHours": "Tiempo de juego (en horas)",
+        "playtimeMinutes": "Tiempo de juego (en minutos)",
+        "PM": "PM",
+        "pm": "pm",
+        "reinx": "ReiNX",
+        "screen": {
+            "allActivity": "Toda la actividad",
+            "recentActivity": "Actividad reciente",
+            "settings": "Ajustes",
+            "summary": "Resumen",
+            "activity": "Actividad",
+            "games": "Juegos"
+        },
+        "sort": {
+            "firstPlayed": "Jugado por primera vez",
+            "heading": "Ordenar títulos",
+            "leastLaunched": "Jugado menos veces",
+            "leastPlaytime": "Jugado menos tiempo",
+            "mostLaunched": "Jugado más veces",
+            "mostPlaytime": "Jugado más tiempo",
+            "name": "Nombre",
+            "recentlyPlayed": "Jugado recientemente"
+        },
+        "sxos": "SX OS",
+        "timesPlayed": {
+            "multiple": "Jugado $[t] veces",
+            "once": "Jugado 1 vez"
+        },
+        "totalPlaytime": {
+            "heading": "Tiempo total de juego:"
+        },
+        "view": {
+            "day": "Por día",
+            "heading": "Ver actividad",
+            "month": "Por mes",
+            "year": "Por año"
+        },
+        "yes": "Sí",
+        "delete": "Eliminar"
+    },
+    "customTheme": {
+        "accent": "Acento",
+        "altBackground": "Panel de fondo de pantalla",
+        "apply": "Aplicar",
+        "background": "Fondo de pantalla",
+        "picker": {
+            "alpha": "Alpha",
+            "blue": "Azul",
+            "green": "Verde",
+            "red": "Rojo",
+            "tip": "Consejo: Mantén ZL/ZR para cambiar valores más rápido!"
+        },
+        "heading": "Personalizar Tema",
+        "highlight1": "Destacado animación 1",
+        "highlight2": "Destacado animación 2",
+        "highlightBG": "Fondo destacado",
+        "image": "Usar imagen de fondo",
+        "imageError": {
+            "body": "La imagen no se pudo encontrar o está corrupta. Por favor comprueba que está correctamente guardada en: /config/NX-Activity-Log/background.png",
+            "heading": "Ocurrió un error..."
+        },
+        "imageHint": "Establece la imagen ubicada en /config/NX-Activity-Log/background.png como el fondo de la aplicación. Si la imagen no es de 1280x720 será redimensionada para ajustarse.",
+        "line": "Línea",
+        "mutedLine": "Línea difuminada",
+        "mutedText": "Texto difuminado",
+        "preset": "Cargar preajuste",
+        "selected": "Seleccionado",
+        "text": "Texto"
+    },
+    "details": {
+        "allTime": "Actividad total",
+        "avgPlaytime": "Promedio de juego",
+        "break": {
+            "appClosed": "Aplicación cerrada",
+            "appLaunched": "Aplicación iniciada",
+            "appResumed": "Aplicación resumida",
+            "appSuspended": "Aplicación suspendida",
+            "heading": "Detalles de la sesión de juego",
+            "length": "Duración de la sesión",
+            "playtime": "Tiempo total de juego"
+        },
+        "firstPlayed": "Primera vez jugado",
+        "lastPlayed": "Última vez jugado",
+        "playSessions": "Sesiones de juego",
+        "playtime": "Tiempo de juego",
+        "popup": {
+            "heading": "Una sesión de juego representa el tiempo entre la ejecución de un juego y el momento en que se cierra.",
+            "msg1": "Se muestra el momento de ejecución, cierre, reproducción y el porcentaje del tiempo total de juego.",
+            "msg2": "Selecciona una sesión para ver un desglose más detallado.",
+            "msg3": "Nota: Las sesiones con un asterisco comienzan antes y/o terminan después de la fecha seleccionada. Su tiempo de juego se ha ajustado para reflejar el rango de tiempo actual, sin embargo, su desglose mostrará la duración completa de la sesión."
+        },
+        "timesPlayed": {
+            "heading": "Veces jugado",
+            "multiple": "$[t] veces",
+            "once": "1 vez"
+        },
+        "edit": {
+            "button": "Corregir",
+            "heading": "Corregir nombre y carátula",
+            "name": "Cambiar nombre",
+            "cover": "Elegir carátula",
+            "reset": "Volver al nombre y carátula originales",
+            "noCovers": "No hay carátulas para elegir. Cópialas en /switch/NX-Activity-Log/covers/ en formato .jpg o .png, de 2 MB como mucho.",
+            "noKeyboard": "No se ha podido abrir el teclado de la consola.",
+            "failed": "No se ha podido guardar. Comprueba que la imagen sea un .jpg o .png y que quede espacio en la SD."
+        }
+    },
+    "recentActivity": {
+        "titleHeading": "Títulos jugados"
+    },
+    "settings": {
+        "about": "Gracias por usar mi aplicación! Espero que te haya sido útil! :)",
+        "appearance": {
+            "24H": "Usar formato 24H",
+            "graph": "Mostrar valores en gráfica",
+            "graphHint": "Alterna si los valores son visibles encima de cada barra en los gráficos.",
+            "heading": "Apariencia",
+            "language": "Idioma",
+            "theme": {
+                "auto": "Automático",
+                "custom": "Personalizado",
+                "dark": "Oscuro",
+                "heading": "Tema",
+                "light": "Claro"
+            },
+            "themeEdit": "Personalizar tema",
+            "themeHint": "El tema a utilizar para la aplicación. Automático elige claro u oscuro según la configuración de tu Switch. Selecciona Personalizado para establecer una imagen de fondo y ajustar los colores."
+        },
+        "launch": {
+            "heading": "Opciones de inicio",
+            "screen": "Pantalla predeterminada",
+            "screenHint": "La pantalla que se muestra al iniciar o después de seleccionar un usuario.",
+            "sort": "Ordenación por defecto",
+            "sortHint": "Ordenación por defecto para 'Toda la actividad' para usar en el inicio.",
+            "view": "Vista por defecto",
+            "viewHint": "El período de actividad para ver en el inicio."
+        },
+        "other": {
+            "heading": "Otras opciones",
+            "hideDeleted": "Ocultar juegos borrados",
+            "hideDeletedHint": "Excluye los juegos borrados de 'Toda la actividad'.",
+            "replace": "Reemplazar página de usuario",
+            "replaceBox": {
+                "error": "Ocurrió un error:",
+                "errorMsg1": "No se encontró el archivo .nro de esta aplicación en la ubicación esperada:",
+                "errorMsg2": "Esta característica requiere que el archivo .nro esté presente en esta ubicación.",
+                "errorMsg3": "Por favor mueve/renombra cualquier archivo y/o directorios y prueba de nuevo.",
+                "success": "Instalación correcta!",
+                "successMsg1": "Los siguientes CFWs han sido detectados y tienen habilitada la siguiente característica:",
+                "successMsg2": "Nota: Esta característica no usa un sysmodule, si encuentra algún error, desactive esta función en la aplicación o elimínela",
+                "successMsg3": "<cfw contents folder>/0100000000001013/exefs.nsp"
+            },
+            "replaceHint": "Reemplaza la página de usuario con esta aplicación. Requiere LayeredFS y Atmosphere 0.10.0+, ReiNX or SXOS.",
+            "adjust": "Ajustar tiempo de juego",
+            "adjustHint": "Ajusta el tiempo de juego de cada título para el usuario elegido.",
+            "hide": "Ocultar juegos",
+            "hideHint": "Elige los juegos que no quieres ver en PlayTrace."
+        },
+        "support": "Puedes apoyarme en Ko-fi:",
+        "translations": "Gracias a las siguientes personas por su ayuda en la traducción de la aplicación:",
+        "update": "Buscar actualizaciones",
+        "updateHint": "Nota: Puedes experimentar problemas si usas 90DNS. Si es el caso, simplemente inténtalo de nuevo.",
+        "importExport": {
+            "confirmDelete": "¿Seguro que quieres eliminar todos los datos importados?",
+            "confirmDeleteBody": "Esta acción no se puede deshacer.",
+            "deleteImport": "Eliminar datos importados",
+            "deleteImportHint": "Elimina los datos de juego importados antes. Hay que reiniciar la aplicación para que tenga efecto.",
+            "deleteSuccessful": "Datos importados eliminados.",
+            "export": "Exportar datos de juego a JSON",
+            "exporting": "Exportando datos...",
+            "exportHint": "Exporta los datos de juego de todos los usuarios a /switch/NX-Activity-Log/export.json. Si el archivo ya existe, se sobrescribirá.",
+            "exportSuccessful": "Datos de juego exportados.",
+            "import": "Importar datos de juego desde JSON",
+            "importing": "Importando datos...",
+            "importHint": "Importa a PlayTrace los datos de juego de /switch/NX-Activity-Log/import.json y sustituye los importados antes. Los datos se asignan a los usuarios con el mismo nombre. Hay que reiniciar la aplicación para que tenga efecto.",
+            "importSuccessful": "Datos de juego importados.",
+            "heading": "Importar y exportar",
+            "noImportFile": "No se encontró import.json en la carpeta indicada.",
+            "importFailed": "No se han podido importar los datos: import.json está dañado o no queda espacio en la SD."
+        },
+        "backup": {
+            "heading": "Copia de seguridad",
+            "save": "Guardar copia",
+            "saveHint": "Guarda el historial, los ajustes y los nombres y carátulas corregidos en /switch/NX-Activity-Log/backups/. Pásala a un PC para no perderla si falla la SD.",
+            "saved": "Copia guardada en /switch/NX-Activity-Log/backups/",
+            "saveFailed": "No se ha podido guardar la copia. Comprueba que quede espacio en la SD.",
+            "restore": "Recuperar copia",
+            "restoreHint": "Añade al historial lo que falte y sustituye los ajustes por los de la copia.",
+            "none": "No hay copias en /switch/NX-Activity-Log/backups/",
+            "confirm": "Recuperar",
+            "confirmBody": "Se añadirán las partidas que falten y se sustituirán los ajustes, los juegos ocultos y los tiempos ajustados. Antes se guardará una copia de lo que hay ahora. PlayTrace se cerrará al terminar: vuelve a abrirlo.",
+            "failed": "No se ha podido recuperar toda la copia. Comprueba que quede espacio en la SD y vuelve a intentarlo."
+        }
+    },
+    "update": {
+        "cancel": "Cancelar",
+        "download": {
+            "dl": "Descargando...",
+            "error": "Imposible descargar el archivo",
+            "success": "Actualización descargada!",
+            "successHint": "La aplicación ahora se actualizará y cerrará.",
+            "successHintPage": "La aplicación ahora se actualizará y reiniciará."
+        },
+        "error": {
+            "heading": "No se puede buscar una actualización!",
+            "tip": "Comprueba tu conexión a internet y vuelve a intentarlo más tarde."
+        },
+        "heading": "Actualización",
+        "newAvailable": "Nueva version $[v] disponible!",
+        "update": "Actualizar",
+        "upToDate": "Tu aplicación está actualizada!",
+        "version": "Version $[v]",
+        "waiting": "Buscando actualizaciones en Github..."
+    },
+    "userSelect": {
+        "heading": "Selecciona un usuario"
+    },
+    "summary": {
+        "week": "Esta semana",
+        "more": "$[t] más",
+        "less": "$[t] menos",
+        "same": "Lo mismo",
+        "lastWeek": "que la semana pasada a estas alturas",
+        "streak": "Racha: $[d] días",
+        "streak1": "Racha: 1 día",
+        "last": "Último juego",
+        "month": "Lo más jugado este mes",
+        "day": {
+            "mon": "L",
+            "tue": "M",
+            "wed": "X",
+            "thu": "J",
+            "fri": "V",
+            "sat": "S",
+            "sun": "D"
+        },
+        "year": {
+            "button": "Tu año",
+            "heading": "Tu año $[y]",
+            "top": "Lo más jugado del año",
+            "played": "Días jugados",
+            "streak": "Racha más larga",
+            "games": "Juegos",
+            "new": "Juegos nuevos",
+            "longest": "Partida más larga",
+            "console": "Consola más usada",
+            "day": "1 día",
+            "days": "$[d] días"
+        }
+    },
+    "adjustPlaytime": {
+        "heading": "Ajustar tiempo de juego",
+        "picker": {
+            "hour": "Horas",
+            "minute": "Minutos",
+            "second": "Segundos"
+        },
+        "save": "Guardar"
+    },
+    "hideTitles": {
+        "heading": "Elegir juegos que ocultar",
+        "save": "Guardar",
+        "titleHidden": "juego oculto",
+        "titlesHidden": "juegos ocultos"
+    }
+}
